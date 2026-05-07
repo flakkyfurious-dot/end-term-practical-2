@@ -1,0 +1,18 @@
+import react,{usestate} form  "react";
+
+function app() {
+    const{name,setName}=useState('');
+
+    const handleChanege={event}=>{
+        setName(event.target.value);
+    };
+    return(
+        <div>
+            <h1>enter ypur name</h1>
+            <input type="text" value="{name}" onchange={handlechange}/>
+        </h2> your name is :{name}</h2>
+        </div>
+    );
+}
+ 
+export  default App();
